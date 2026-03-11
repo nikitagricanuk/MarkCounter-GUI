@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MarkCounter_GUI.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+                Text="Mark Counter"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <!-- <CollectionView ItemsSource="{Binding Items}"> -->
+            <!--     <CollectionView.ItemTemplate> -->
+            <!--         <DataTemplate> -->
+            <!--             <Entry Text="{Binding .}" /> -->
+            <!--         </DataTemplate> -->
+            <!--     </CollectionView.ItemTemplate> -->
+            <!-- </CollectionView> -->
+                
+            <Button
+                x:Name="CountBtn"
+                Text="Count marks" 
+                SemanticProperties.Hint="Counts the number of each mark"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+            
+            <Label
+                x:Name="ResultLabel"
+                Text="Result: (will be shown here)"
+                FontSize="18"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2" />
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
